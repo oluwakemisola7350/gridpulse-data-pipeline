@@ -1,0 +1,25 @@
+[project]
+name = "gridpulse-data-pipeline"
+version = "0.1.0"
+description = "Weather-aware renewable energy and electricity grid intelligence platform for Germany."
+readme = "README.md"
+authors = [
+    { name = "oluwakemisola", email = "oluwakemisolausman@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "geopandas>=1.2.1",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+gridpulse-data-pipeline = "gridpulse_data_pipeline:main"
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
